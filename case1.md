@@ -1,3 +1,4 @@
+# 2022/06/22 に作成しました。必ず内容を確認してください。
 # Case study 1: Transcript-based RNA-seq pipeline
 
 updated: Sep 11, 2021
