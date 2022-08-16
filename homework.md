@@ -42,6 +42,10 @@ ls, cd, mkdir, pwd, cp
 ```
 less, cat, head, tail, wc, grep
 ```
+コマンドマニュアルの参照
+```
+man
+```
 
 3. リダイレクト、パイプの使い方を習熟しておく（UNIX基本コマンドテキスト 実習21, 22）
 
