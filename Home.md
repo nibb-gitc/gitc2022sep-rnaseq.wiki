@@ -25,7 +25,7 @@
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 
 * 0. [[Introduction|]]
-* 1. [[NGS 基本フォーマットとツール 復習と補足 (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|]]
+* 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|]]
 * 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|]]
 * 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|]]
 * 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|]]
