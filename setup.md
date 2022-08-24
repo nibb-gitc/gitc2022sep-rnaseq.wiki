@@ -28,7 +28,7 @@
       * M1 プロセッサ Mac には、Java included はインストールできない。Javaを別にインストールし、「Separate Java 11 required」を選択すること
   * R　
     * https://www.r-project.org/
-    * 追加のCRANパッケージとして 
+    * 追加のCRANパッケージ：
       * coop
       * dendextend
       * gplots
@@ -38,7 +38,7 @@
       * rgl
       * Rtsne
       * umap<br>
-    * Bioconductorのパッケージとして (https://bioconductor.org/install/ を参照)
+    * Bioconductorのパッケージ (https://bioconductor.org/install/ を参照)：
       * edgeR
       * topGO
       * Rgraphviz
