@@ -2,14 +2,14 @@
 ## 演習問題
 
 ### NGSの基礎 1, 2
-* [[ex101]] -- NGS基礎復習問題集 [Nishide] 
-* [[ex201]] -- IGVによる可視化 [Yamaguchi]
-* [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2） [Shigenobu] 
+* [[ex101]] -- NGS基礎復習問題集 [Nishide] [要確認]
+* [[ex201]] -- IGVによる可視化 [Yamaguchi]　[要確認]
+* [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2） [Shigenobu] [要確認]
 
 ### RNA-seq基礎 3
-* [[ex301]] -- data import and visualization [shige]
-* [[ex302]] -- MA plot [shige]
-* [[ex303]] -- Volcano plot [shige]
+* [[ex301]] -- data import and visualization [shige]　[要確認][ブラッシュアップ中です]
+* [[ex302]] -- MA plot [shige]　[要確認]
+* [[ex303]] -- Volcano plot [shige]　[要確認]
 
 ### RNA-seq解析パイプライン transcript-based (4) and genome-based (5) pipeline
 * [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige] 
