@@ -36,6 +36,7 @@
     * Bioconductorのパッケージとして (https://bioconductor.org/install/ を参照)
       * edgeR
       * topGO
+      * Rgraphviz
       * org.Mm.eg.db
       * org.Sc.sgd.db
       * AnnotationHub
