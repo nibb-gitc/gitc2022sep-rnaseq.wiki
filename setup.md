@@ -24,6 +24,8 @@
 * コースで使う解析ソフトウェアをお手持ちの端末にインストールしてください。
   * IGV 
     * http://software.broadinstitute.org/software/igv/
+    * Download IGV → OSに合った「Java included」を選択してインストール
+      * M1 プロセッサ Mac には、Java included はインストールできない。Javaを別にインストールし、「Separate Java 11 required」を選択すること
   * R　
     * https://www.r-project.org/
     * 追加のCRANパッケージとして 
