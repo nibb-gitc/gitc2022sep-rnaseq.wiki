@@ -28,7 +28,7 @@
       * M1 プロセッサ Mac には、Java included はインストールできない。Javaを別にインストールし、「Separate Java 11 required」を選択すること
   * R　
     * https://www.r-project.org/
-      * 以下、追加で必要なパッケージ（依存パッケージを含む）（インストールで困ったら）
+      * 以下、追加で必要なパッケージ（依存パッケージを含む）（[インストールで困ったら](https://github.com/nibb-gitc/gitc2022sep-rnaseq/wiki/R%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)）
       * CRAN パッケージ：
         * coop
         * dendextend
