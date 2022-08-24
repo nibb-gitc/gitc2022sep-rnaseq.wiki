@@ -41,7 +41,7 @@
       * org.Sc.sgd.db
       * AnnotationHub
       * clusterProfiler<br>
-      が必要です。それぞれ関連するパッケージも含めてインストールしてください。
+      が必要です。それぞれ依存パッケージも含めてインストールしてください。
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
     * Excel, OpenOffice Calc, Numbers など何を使用しても構いません。
