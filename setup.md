@@ -26,13 +26,16 @@
     * http://software.broadinstitute.org/software/igv/
   * R　
     * https://www.r-project.org/
-    * 追加のパッケージとして 
+    * 追加のCRANパッケージとして 
       * coop
       * dendextend
       * gplots
       * ggnewscale
       * ggridges
-      * ggupset<br>
+      * ggupset
+      * rgl
+      * Rtsne
+      * umap<br>
     * Bioconductorのパッケージとして (https://bioconductor.org/install/ を参照)
       * edgeR
       * topGO
