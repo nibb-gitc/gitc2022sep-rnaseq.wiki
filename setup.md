@@ -28,25 +28,27 @@
       * M1 プロセッサ Mac には、Java included はインストールできない。Javaを別にインストールし、「Separate Java 11 required」を選択すること
   * R　
     * https://www.r-project.org/
-    * 追加のCRANパッケージ：
-      * coop
-      * dendextend
-      * gplots
-      * ggnewscale
-      * ggridges
-      * ggupset
-      * rgl
-      * Rtsne
-      * umap<br>
-    * Bioconductorのパッケージ (https://bioconductor.org/install/ を参照)：
-      * edgeR
-      * topGO
-      * Rgraphviz
-      * org.Mm.eg.db
-      * org.Sc.sgd.db
-      * AnnotationHub
-      * clusterProfiler<br>
-      が必要です。それぞれ依存パッケージも含めてインストールしてください。
+      * 以下、追加で必要なパッケージ（依存パッケージを含む）（インストールで困ったら）
+      * CRAN パッケージ：
+        * coop
+        * dendextend
+        * gplots
+        * ggnewscale
+        * ggridges
+        * ggupset
+        * rgl
+        * Rtsne
+        * umap<br>
+      * Bioconductor パッケージ (https://bioconductor.org/install/ を参照)：
+        * edgeR
+        * topGO
+        * Rgraphviz
+        * org.Mm.eg.db
+        * org.Sc.sgd.db
+        * AnnotationHub
+        * clusterProfiler<br>
+
+
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
     * Excel, OpenOffice Calc, Numbers など何を使用しても構いません。
