@@ -25,14 +25,14 @@
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 
 * 0. [[Introduction|]]
-* 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|]]
-* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|]]
-* 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|]]
-* 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|]]
-* 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|]]
-* 6. [[多変量解析 (Multivariate analysis)|]]
-* 7. [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2022mar-rnaseq/blob/main/textbook/7_GITC2203-RNAseqDeNovo.pdf) 
-* 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2022mar-rnaseq/blob/main/textbook/8_GOanalysis.pdf]]
+* 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/1_NGS_advanced_202208.pdf]]
+* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/2_NGS_IGV.pdf]]
+* 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/3_GITC2208-RNAseqPLbasic_SS_220821a.pdf]]
+* 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/4_GITC2208-RNAseqTranscriptBased_SS_220821a.pdf]]
+* 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
+* 6. [RNA-seq：_de novo_ (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/6_GITC2208-RNAseqDeNovo_SS_220821a.pdf) 
+* 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/7_NIBB_training_course_2022Sep_MS_p-h_v1.pdf]]
+* 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/8_GOanalysis.pdf]]
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信教授まで (shige@nibb.ac.jp)<br> 
 The copyright of the lecture materials belongs to the National Institute for Basic Biology, Japan.<br>Unauthorized reproduction or commercial use is prohibited.<br>For inquiries such as quotations, please contact Professor Shigenobu (shige@nibb.ac.jp).
