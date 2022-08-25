@@ -2,7 +2,7 @@
 ## 演習問題
 
 ### NGSの基礎 1, 2
-* [[ex101]] -- NGS基礎問題集 [Nishide] [要確認]
+* [[ex101]] -- NGS基礎問題集 [Nishide]
 * [[ex201]] -- IGVによる可視化 [Yamaguchi]　[要確認]
 * [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2） [Shigenobu] [要確認]
 
