@@ -12,7 +12,7 @@
     * インストール・利用方法は[こちら](https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/documents/Zoom_setup.pdf)
     * **可能な限りアップデートを行っていただき、バージョン5.7以上での利用をお願いします。**
 
-  * Slack
+  * Slack(受講生のみ)
     * https://slack.com/intl/ja-jp/
     * 講義中でのマシントラブル、個別の質問などの対応に使用します。
     * PCやスマートフォンで利用可能です。
