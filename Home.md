@@ -43,7 +43,7 @@ The copyright of the lecture materials belongs to the National Institute for Bas
 
 ### サンプルデータ
 
-* [[sample_data|https://www.nibb.ac.jp/cproom/gitc/gitc202202.html]] 只今新しいサンプルデータの準備中です。今しばらくお待ちください
+* [[sample_data|https://www.nibb.ac.jp/cproom/gitc/gitc202208.html]] 8/26追記: 講義で使用するデータが準備できました。こちらからダウンロードをお願いします。
 
 ## 参考
 
