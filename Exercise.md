@@ -15,7 +15,7 @@
 * [[ex401]] -- Transcript-based RNA-seq pipeline: mapping-free pipeline using Salmon [shige]  [要確認]
 * [[ex402]] -- edgeR: Differential expression analysis (classic) [shige] [要確認]
 * [[ex403]] -- [advanced] edgeR (linear model) [shige] [要確認]
-* [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] [確認済]
+* [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi]
 
 ### 多変量解析 6
 * [[ex601]] -- 階層クラスタリング [Sato]
@@ -36,7 +36,7 @@
 ## 実戦演習
 
 * [[case1]] -- transcript-based RNA-seq, pair-wise comparison. (salmon/edgeR )  [shige] [要確認]
-* [[case2]] -- genome-based RNA-seq analysis (HISAT2/StringTie/edgeR workflow)  [Yamaguchi][要確認]
+* [[case2]] -- genome-based RNA-seq analysis (HISAT2/StringTie/edgeR workflow)  [Yamaguchi]
 * [[case3]] -- transcript-based RNA-seq, multivariate analysis of three samples including clustering (salmon/edgeR )   [shige][要確認]
 * [[case4]] -- Annotate Trinity assembly using BLAST [shige][要確認]
 
