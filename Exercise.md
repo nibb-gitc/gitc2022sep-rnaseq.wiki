@@ -18,9 +18,10 @@
 * [[ex501]] -- Genome-based RNA-seq pipeline (mapping and counting) [Yamaguchi] [確認済]
 
 ### 多変量解析 6
-* [[ex601]] -- 階層クラスタリング [Sato] [要確認]
-* [[ex602]] -- MDSによる可視化　 [Sato] [要確認]
-* [[ex603]] -- k-means法による次元圧縮　 [Sato] [要確認]
+* [[ex601]] -- 階層クラスタリング [Sato]
+* [[ex602]] -- MDSによる可視化　 [Sato]
+* [[ex603]] -- k-means法による次元圧縮　 [Sato] [要確認][内容アップデート中]
+* [[ex604]] -- t-SNE, UMAP
 
 ### RNA-seq解析パイプライン _de_ _novo_ 7
 * [[ex701]] -- Trinity _de_ _novo_ assembly [shige][要確認] 
