@@ -1,4 +1,3 @@
-# 2022/06/22 に作成しました。必ず内容を確認してください。
 # Case study 2: Genome-based RNA-Seq pipeline
 
 アラビドプシス(Arabidopsis thaliana)のRNA-seqを行った。ライブラリは2D sample (2days dark conditionで生育させた黄色芽生え)と2D2L sample (その後さらに2days light conditionで生育させた緑化芽生え）でそれぞれsampling duplicateを３つ用意した。シーケンスはpaired-end（インサートの両端を読む）で76bpシークエンスしたものを事前にpre-processing (cutadapt処理済)している。
@@ -101,15 +100,6 @@ $multiqc -d .
 ```
 で、カレントディレクトリーにあるstats情報を認識し、集計したhtmlファイル等が得られる。
 https://multiqc.info/docs/#hisat2
-
-<s>
-awsからファイルを自分の手元にコピーするには、自分の手元のマシンから、以下。
-**は受講者それぞれの番号
-```
-scp course**@bias.nibb-gitc.link:~/gitc/data0/KY/genome_base/case2/*.html .
-```
-</s>
-
 
 ![](https://github.com/nibb-gitc/gitc2022mar-rnaseq/blob/main/WSB000001.JPG)
 
