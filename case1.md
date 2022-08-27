@@ -366,6 +366,10 @@ plotMDS(D)
 
 ## Revision History
 
+### 2022-8-28
+
+* 動作確認＋minor update. salmon: v1.8.0; edgeR: 3.32.1
+
 ### 2022-2-26
 
 * minor update. salmon v1.7.0
