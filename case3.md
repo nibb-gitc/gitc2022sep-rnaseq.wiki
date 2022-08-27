@@ -1,4 +1,3 @@
-# 2022/06/22 に作成しました。必ず内容を確認してください。
 # Case study 3: Transcript-based RNA-Seq pipeline (alignment-free)
 
 シロイヌナズナ(_Arabidopsis thaliana_)のRNA-seqを行った。ライブラリは2D sample (2days dark conditionで生育させた黄色芽生え)と2D2L sample (その後さらに2days light conditionで生育させた緑化芽生え）,4D sample (2days dark condition後引き続き 2days dark conditionで生育させたもの) の３条件、それぞれbiological replicates を３つ用意した。シーケンスはpaired-end（インサートの両端を読む）で76bpシークエンスした(MiSeq)。
@@ -426,6 +425,10 @@ heatmap.2(as.matrix(logcpm.top200), col=heatmapColors, scale="row", trace="none"
 <img src="https://raw.githubusercontent.com/nibb-gitc/gitc2019mar-rnaseq/master/images4wiki/prac3-heatmap3.png" width="480">
 
 ## Revision History
+
+### 2022-8-28
+
+* 動作確認
 
 ### 2021-9-12
 
