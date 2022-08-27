@@ -1,7 +1,6 @@
-# 2022/06/22 に作成しました。必ず内容を確認してください。
 # Case study 1: Transcript-based RNA-seq pipeline
 
-updated: Sep 11, 2021
+updated: Aug 28, 2022
 
 Copyright: Shuji Shigenobu <shige@nibb.ac.jp> (NIBB)
 
@@ -183,7 +182,7 @@ AT5G67440.1	3	2	9	15	10	5
 
 〜〜〜参考スタート〜〜〜
 
-注）以下は前回のコースまでに使ったrubyスクリプトを使ったカウントマトリックスの作成法です。今回は上記の通りsalmon quantmerge で同じことが実現できますので、rubyスクリプトは不要です。ただ、参考までに記録を残しておきます。（スクリプトは改造して応用が効くので、参考したい方のために）。
+注）以下は数回前のコースまでに使ったrubyスクリプトを使ったカウントマトリックスの作成法です。今回は上記の通りsalmon quantmerge で同じことが実現できますので、rubyスクリプトは不要です。ただ、参考までに記録を残しておきます。（スクリプトは改造して応用が効くので、参考したい方のために）。
 
 サンプルごとに別々のファイルに記録されているsalmonのカウントデータを、ひとつのファイルにまとめる。edgeRは、TPMでなくカウントデータを入力としなければいけない。それぞれの、quant.sf　ファイルの、NumReads カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプトmerge_salmon_quant.rb`を使って欲しい。スクリプトは、~/gitc/data/EX/case1/ にある。
 
@@ -217,7 +216,7 @@ R環境
 
 ```R
 > library(edgeR)
-> dat <- read.delim("salmon_quant.txt", comment.char="#", row.name=1)
+> dat <- read.delim("salmon_quant.txt",  row.name=1)
 > head(dat)
             salmon_out_D1 salmon_out_D2 salmon_out_D3 salmon_out_L1
 AT1G01010.1             6             5             5             0
