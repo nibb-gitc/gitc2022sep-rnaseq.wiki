@@ -41,4 +41,4 @@
 * [[case4]] -- Annotate Trinity assembly using BLAST [shige][要確認]
 
 ## 演習　特別編　SARS-CoV-2
-* [[ex202]] -- IGVによる可視化（SARS-CoV-2） [Shigenobu][要確認][内容アップデート予定]
+* [[ex202]] -- IGVによる可視化（SARS-CoV-2） [Shigenobu][要確認]
