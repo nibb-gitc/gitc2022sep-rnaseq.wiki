@@ -4,7 +4,7 @@
 ### NGSの基礎 1, 2
 * [[ex101]] -- NGS基礎問題集 [Nishide]
 * [[ex201]] -- IGVによる可視化 [Yamaguchi]　[要確認]
-* [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2） [Shigenobu][要確認]
+* [[ex202]] -- IGVによる可視化（特別編SARS-CoV-2） [Shigenobu]
 
 ### RNA-seq基礎 3
 * [[ex301]] -- data import and visualization [shige]
@@ -41,4 +41,4 @@
 * [[case4]] -- Annotate Trinity assembly using BLAST [shige][要確認]
 
 ## 演習　特別編　SARS-CoV-2
-* [[ex202]] -- IGVによる可視化（SARS-CoV-2） [Shigenobu][要確認]
+* [[ex202]] -- IGVによる可視化（SARS-CoV-2） [Shigenobu]
