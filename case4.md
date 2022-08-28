@@ -69,7 +69,7 @@ $ blastx -query Trinity_Daikon.fasta -db TAIR10.pep -num_threads 4 \
 less などで blastx_results.txt の中身を確認しておこう。
 
 一つのqueryに対し複数のヒットが記録されているのがわかる。下流の解析を簡単にするために、トップヒットのみを抽出する。
-そのためにsortコマンドを駆使する（内山先生の講義資料のp13[BLASTタブ区切り出力からのベストヒット抽出]を参照）。
+そのためにsortコマンドを駆使する（内山先生の講義資料のp14[BLASTタブ区切り出力からのベストヒット抽出]を参照）。
 
 ```
 sort -k1,1 -s -u blastx_results.txt > blastx_results_tophit.txt
@@ -140,8 +140,15 @@ diamond blastx --query Trinity_Daikon.fasta \
 ```
 sort -k1,1 -s -u diamond_results.txt > diamond_results_tophit.txt
 wc diamond_results_tophit.txt
-  21023  252276 1640313 diamond_results_tophit.txt
+  21011  252132 1639624 diamond_results_tophit.txt
 ```
+
+map率はblastxと比べてどうだろうか？
+
+21011 / 23167 = 0.9069 
+
+diamondは90.7%。blastxの91.4% に比べ僅かに下回るだけで、高速性によって検索の感度はほとんど犠牲になっていないといえる。
+
 
 ## Populate annotations
 
