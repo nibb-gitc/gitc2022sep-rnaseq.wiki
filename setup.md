@@ -36,7 +36,7 @@
         * ggnewscale
         * ggridges
         * ggupset
-        * rgl （インストールが失敗する場合は先に、Xquartz https://www.xquartz.org/ をインストールする（Mac））
+        * rgl  (インストールできない時は先に Xquartz https://www.xquartz.org/ をインストールする(Mac))
         * Rtsne
         * umap<br>
       * Bioconductor パッケージ (https://bioconductor.org/install/ を参照)：
