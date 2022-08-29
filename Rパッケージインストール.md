@@ -30,11 +30,11 @@
 #### Bioconductor パッケージインストーラから見えない場合（org.Sc.sgd.db, org.Mm.eg.db 等）
 
 ```
-if (!require(“BiocManager”, quietly = TRUE))
+> if (!require(“BiocManager”, quietly = TRUE))
     install.packages(“BiocManager”)
-BiocManager::install(version = "3.15")
-BiocManager::install("org.Sc.sgd.db")
-BiocManager::install("org.Mm.eg.db")
+> BiocManager::install(version = "3.15")
+> BiocManager::install("org.Sc.sgd.db")
+> BiocManager::install("org.Mm.eg.db")
 ```
 
 途中で
