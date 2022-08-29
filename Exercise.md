@@ -28,8 +28,8 @@
 * [[ex703]] -- BUSCO によるtranscritomeの評価 [shige][要確認][BUSCO install 確認中]
 
 ### アノテーションやGene Ontology解析 8
-* [[ex801]] -- Annotation using similarity based methods [uchiyama][要確認]
-* [[ex802]] -- GO enrichment analysis (with public annotation) [uchiyama][要確認]
+* [[ex801]] -- Annotation using similarity based methods [uchiyama]
+* [[ex802]] -- GO enrichment analysis (with public annotation) [uchiyama]
 * [[ex803]] -- GO enrichment analysis (with user annotation) [uchiyama][要確認]
 
 ## 実戦演習
