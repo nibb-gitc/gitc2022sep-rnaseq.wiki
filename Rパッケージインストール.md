@@ -9,7 +9,7 @@
 
 インストール結果やエラーなどは、Rの画面に出る
 
-* もし下記のエラーが出た場合
+#### もし下記のエラーが出た場合
 
 
 ```
@@ -24,3 +24,36 @@
 ```
 
 何を選んでもよいが、おすすめは一番上の「0-Cloud[https]」
+
+
+
+#### Bioconductor パッケージインストーラから見えない場合（org.Sc.sgd.db, org.Mm.eg.db 等）
+
+```
+if (!require(“BiocManager”, quietly = TRUE))
+    install.packages(“BiocManager”)
+BiocManager::install(version = "3.15")
+BiocManager::install("org.Sc.sgd.db")
+BiocManager::install("org.Mm.eg.db")
+```
+
+途中で
+
+```
+Update all/some/none? [a/s/n]:
+```
+
+と聞かれたときは、a を押す（all）
+
+先にrglをインストールしていて、
+
+```
+  利用できるバイナリー版がありますがソース版は後者です:
+     binary  source needs_compilation
+rgl 0.108.3 0.109.6              TRUE
+
+ パッケージのソースからインストールを行いますか? (コンパイルが必要です)  (Yes/no/cancel) 
+```
+
+これは「no」で回避、少し古いが先に入っているバイナリー版を使う。
+ここでコンパイルするとだいたい失敗する
