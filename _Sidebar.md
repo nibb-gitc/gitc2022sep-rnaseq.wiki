@@ -15,4 +15,4 @@
 
 ## 参考
 * [[GITC NGS解析入門 Wiki|https://github.com/nibb-unix/gitc202202-unix/wiki]]
-#### [[Wikiトップ|https://github.com/nibb-gitc/gitc2022mar-rnaseq/wiki]]
+#### [[Wikiトップ|https://github.com/nibb-gitc/gitc2022sep-rnaseq/wiki]]
