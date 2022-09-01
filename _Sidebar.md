@@ -10,8 +10,8 @@
 * [[よくある質問|FAQ]]
 * [[正誤表|Errata]]
 * 受講後アンケート
-  * [[受講生の方|https://forms.gle/jhgVqS53tYWdsn7m8]]
-  * [[聴講生の方|https://forms.gle/c1ubu75XDAJEcjTVA]]
+  * [[受講生の方|https://forms.gle/knbbmEt66P5Rg6SG8]]
+  * [[聴講生の方|https://forms.gle/ExMUfF1w1SUusqRTA]]
 
 ## 参考
 * [[GITC NGS解析入門 Wiki|https://github.com/nibb-unix/gitc202202-unix/wiki]]
