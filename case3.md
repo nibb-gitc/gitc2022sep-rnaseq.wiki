@@ -237,7 +237,7 @@ AT5G67440.1	3	2	9	8	9	10	16	15	9
 (例) ユーザー名やファイルのパスは適宜変更すること
 
 ```
-scp courseXX@bias.nibb-gitc.link:~/case3/salmon.quant.matrix.txt  ./
+scp courseXX@bias5.nibb.ac.jp:~/case3/salmon.quant.matrix.txt  ./
 ```
 
 Rを起動し、scpのあるディレクトリで作業をする。setwdコマンドなどを使ってワーキングディレクトリを設定する。
