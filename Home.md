@@ -26,11 +26,11 @@
 
 * 0. [[Introduction|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/0_GITC2208-overview.pdf]]
 * 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/1_NGS_advanced_202208.pdf]]
-* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/2_NGS%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf]] (8/25 Update)
-* 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/3_GITC2208-RNAseqPLbasic_SS_220821a_HO.pdf]] (8/25 Update)
-* 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/4_GITC2208-RNAseqTranscriptBased_SS_220821a_HO.pdf]] (8/25 Update)
+* 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/2_NGS%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf]]
+* 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/3_GITC2208-RNAseqPLbasic_SS_220821a_HO.pdf]]
+* 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/4_GITC2208-RNAseqTranscriptBased_SS_220821a_HO.pdf]]
 * 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
-* 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/6_GITC2208-RNAseqDeNovo_SS_220821a.pdf) (8/25 Update)
+* 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/6_GITC2208-RNAseqDeNovo_SS_220821a.pdf)
 * 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/7_NIBB_training_course_2022Sep_MS_p-h_v1.pdf]]
 * 8. [[Gene Ontology 解析|https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/textbook/8_GOanalysis.pdf]]
 
