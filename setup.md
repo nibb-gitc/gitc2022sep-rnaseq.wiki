@@ -10,7 +10,7 @@
     * 講義はZoomで配信されます。
     * クライアント版を推奨いたします。
     * インストール・利用方法は[こちら](https://github.com/nibb-gitc/gitc2022sep-rnaseq/blob/main/documents/Zoom_setup.pdf)
-    * **可能な限りアップデートを行っていただき、バージョン5.7以上での利用をお願いします。**
+    * **可能な限りアップデートを行っていただき、バージョン5.12以上での利用をお願いします。**
 
   * Slack (受講生のみ)
     * https://slack.com/intl/ja-jp/
